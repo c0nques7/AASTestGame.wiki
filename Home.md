@@ -1,0 +1,1 @@
+Welcome to the Monday Night Zombie Rumble wiki!
