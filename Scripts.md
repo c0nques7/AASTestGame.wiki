@@ -1,43 +1,43 @@
 In here you will find all of the scripts utilized by MNZR
-NewLevelSelect.cs
-TestShooting.cs
-GameManager.cs
-PlaySoundAtInterval.cs
-NewTimer.cs
-LetsHaveAChat.cs
-CameraFocalPoint.cs
-LevelSelect.cs
-Timer.cs
-TargetScript.cs
-PointCounter.cs
-PlayerHealth.cs
-NewTargetScript.cs
-UITransitions.cs
-TestController.cs
-PanelOptions.cs
-OptionControl.cs
-Mode.cs
-MenuSelect.cs
-MenuControl.cs
-LoadSave.cs
-LanguageControl.cs
-WS_OPTIONS_LANGUAGE.cs
-WS_MAIN_LANGUAGEcs
-GameConfig.cs
-Dialogue.cs
-CustomInput.cs
-ChangeKeyboard.cs
-FPSMove.cs
-PanelOptionsEditor.cs
-OptionsControlEditor.cs
-MenuControlEditor.cs
-LanguageControlEditor.cs
-MainScene.cs
-UIControllerStateMachine.cs
-UIController.cs
-OverrideControllerToolSettings.cs
-DecoratedEditor.cs
-AnimatorOverrideControllerInspector.cs
-AnimatorOverrideControllerExtensions.cs
-UiControllerSettings.cs
-UIControllerInspections.cs
+* NewLevelSelect.cs
+* TestShooting.cs
+* GameManager.cs
+* PlaySoundAtInterval.cs
+* NewTimer.cs
+* LetsHaveAChat.cs
+* CameraFocalPoint.cs
+* LevelSelect.cs
+* Timer.cs
+* TargetScript.cs
+* PointCounter.cs
+* PlayerHealth.cs
+* NewTargetScript.cs
+* UITransitions.cs
+* TestController.cs
+* PanelOptions.cs
+* OptionControl.cs
+* Mode.cs
+* MenuSelect.cs
+* MenuControl.cs
+* LoadSave.cs
+* LanguageControl.cs
+* WS_OPTIONS_LANGUAGE.cs
+* WS_MAIN_LANGUAGEcs
+* GameConfig.cs
+* Dialogue.cs
+* CustomInput.cs
+* ChangeKeyboard.cs
+* FPSMove.cs
+* PanelOptionsEditor.cs
+* OptionsControlEditor.cs
+* MenuControlEditor.cs
+* LanguageControlEditor.cs
+* MainScene.cs
+* UIControllerStateMachine.cs
+* UIController.cs
+* OverrideControllerToolSettings.cs
+* DecoratedEditor.cs
+* AnimatorOverrideControllerInspector.cs
+* AnimatorOverrideControllerExtensions.cs
+* UiControllerSettings.cs
+* UIControllerInspections.cs
