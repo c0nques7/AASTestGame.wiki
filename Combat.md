@@ -9,5 +9,5 @@
 
 ## Gun Scripts
 * [ArmControllerScript.cs](https://github.com/c0nques7/AASTestGame/wiki/ArmControllerScript)
-* [WeaponManager.cs]9https://github.com/c0nques7/AASTestGame/wiki/WeaponManager)
+* [WeaponManager.cs](https://github.com/c0nques7/AASTestGame/wiki/WeaponManager)
 
