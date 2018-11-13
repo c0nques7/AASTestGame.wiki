@@ -1,7 +1,7 @@
 # Combat
 
 ## Player Scripts
-* PlayerHealth.cs
+[* PlayerHealth.cs](https://github.com/c0nques7/AASTestGame/wiki/PlayerHealth)
 
 ## Zombie Scripts
 * ZombieHealth.cs
