@@ -10,5 +10,5 @@ Welcome to the Monday Night Zombie Rumble wiki!
 
 [Target Gallery](https://github.com/c0nques7/AASTestGame/wiki/Target-Gallery)
 
-Timer, Fastest Time, Scoring, Points and High Score.
+[Timer, Fastest Time, Scoring, Points and High Score.](https://github.com/c0nques7/AASTestGame/wiki/Timer,-Fastest Time,-Scoring,-Points-and-High Score.)
 
