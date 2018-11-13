@@ -8,7 +8,7 @@ Main Menu, Level Select, and Pause Menu
 
 [Combat](https://github.com/c0nques7/AASTestGame/wiki/Combat)
 
-Target Gallery
+[Target Gallery](https://github.com/c0nques7/AASTestGame/wiki/Target-Gallery)
 
 Timer, Fastest Time, Scoring, Points and High Score.
 
