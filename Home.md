@@ -6,7 +6,7 @@ Welcome to the Monday Night Zombie Rumble wiki!
 
 Main Menu, Level Select, and Pause Menu
 
-Combat
+[Combat](https://github.com/c0nques7/AASTestGame/wiki/Combat)
 
 Target Gallery
 
